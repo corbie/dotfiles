@@ -167,7 +167,7 @@ nmap <Leader>fg :Ag<CR>
 nmap <Leader>fr :Rg<CR>
 nmap <Leader>fh :Helptags<CR>
 nmap <Leader>ft :Tags<CR>
-nmap <Leader>fm :Man 3 <C-r><C-w><CR>
+nmap <Leader>fm :vertical Man 3 <C-r><C-w><CR>
 " toggle window scroll binding
 nmap <leader>b :windo set scrollbind!<CR>
 " clear search highlight
@@ -206,7 +206,7 @@ map <leader>s :SaveSession<CR>
 " show tags window
 nmap <leader>t :TagbarToggle<CR>
 " terminal
-map <leader>T :terminal ++rows=15 ++close /bin/bash -l<CR>
+map <leader>T :vertical terminal /bin/bash -l<CR>i
 " toggle line numbers
 nmap <leader>u :set nu!<CR>
 " edit $MYVIMRC
