@@ -1,7 +1,6 @@
-link-url = true
-font-family						= Iosevka
+font-family						= Monaspace Argon
 font-size							= 13
-font-thicken					= true
+link-url							= true
 theme									= Solarized Dark Patched
 window-height					= 55
 window-padding-x			= 0

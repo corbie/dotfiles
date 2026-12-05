@@ -12,9 +12,6 @@ set omnifunc=ale#completion#OmniFunc
 let g:ale_completion_enabled = 1
 let g:ale_use_neovim_lsp_api = 0
 set belloff=all
-if !has('gui_running')
-  set t_Co=256
-endif
 
 "" Vim-plug
 " Install
@@ -117,7 +114,8 @@ set smartcase
 set title " Set terminal window title to filename
 " GUI options
 if has('gui_running')
- set guifont=Iosevka:h13
+ set t_Co=256
+ set guifont=Monaspace\ Argon:h13
  set guicursor+=a:blinkon0
  set guioptions-=l
  set guioptions-=r

@@ -10,6 +10,8 @@ brew "aider"
 brew "source-highlight"
 # Formatter/translator for text files to numerous formats
 brew "asciidoc"
+# Planetarium for your terminal
+brew "astroterm"
 # Security-oriented static analyser for Python code
 brew "bandit"
 # Bourne-Again SHell, a UNIX command interpreter
@@ -278,9 +280,14 @@ cask "cloudflare-warp"
 cask "dash"
 # Web browser
 cask "firefox"
+# Narrow monospaced coding typeface with configurable character shapes
 cask "font-iosevka"
+# Proportional sans serif companion to the Iosevka coding family
 cask "font-iosevka-aile"
+# Proportional slab serif companion to the Iosevka coding family
 cask "font-iosevka-etoile"
+# Five monospaced coding families with matching character widths
+cask "font-monaspace"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
@@ -301,10 +308,14 @@ cask "menumeters"
 cask "microsoft-auto-update"
 # Meet, chat, call, and collaborate in just one place
 cask "microsoft-teams"
+# Save articles to read, highlight key content, and organise notes for review
+cask "reader"
 # Build, run, and govern agents across the software development lifecycle
 cask "docker/tap/sbx", trusted: true
 # Text editor for code, markup and prose
 cask "sublime-text"
+# Mesh VPN based on WireGuard
+cask "tailscale-app"
 # Multimedia player
 cask "vlc"
 # Open-source version of the X.Org X Window System
