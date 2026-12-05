@@ -123,6 +123,14 @@ endif
 
 
 "" Keybindings and aliases
+" map <Esc> to exit terminal-mode
+tnoremap <Esc> <C-\><C-n>
+" use regular C-w window moves in terminal-mode
+tnoremap <C-w>h <C-\><C-N><C-w>h
+tnoremap <C-w>j <C-\><C-N><C-w>j
+tnoremap <C-w>k <C-\><C-N><C-w>k
+tnoremap <C-w>l <C-\><C-N><C-w>l
+
 " Tabs
 nmap th :tabprev<CR>
 nmap tl :tabnext<CR>
