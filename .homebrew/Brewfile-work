@@ -4,8 +4,6 @@ tap "docker/tap", trusted: true
 tap "hashicorp/tap"
 tap "samkleespies/ghostcfg"
 tap "universal-ctags/universal-ctags"
-# AI pair programming in your terminal
-brew "aider"
 # Source-code syntax highlighter
 brew "source-highlight"
 # Formatter/translator for text files to numerous formats
@@ -26,8 +24,6 @@ brew "binwalk"
 brew "bottom"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
-# Console-based Audio Visualizer for ALSA
-brew "cava"
 # Like cat but displays content with syntax highlighting
 brew "ccat"
 # Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript
@@ -68,8 +64,6 @@ brew "docker-compose"
 brew "docker-credential-helper"
 # Text processing system for reStructuredText
 brew "docutils"
-# Convert text between DOS, UNIX, and Mac formats
-brew "dos2unix"
 # AST-based pattern checker for JavaScript
 brew "eslint"
 # Simple, fast and user-friendly alternative to find
@@ -212,8 +206,6 @@ brew "sf-pwgen"
 brew "shellcheck"
 # Autoformat shell script source code
 brew "shfmt"
-# SMART hard drive monitoring
-brew "smartmontools"
 # Typography prettifier
 brew "smartypants"
 # Test SSL/TLS enabled services to discover supported cipher suites
@@ -306,8 +298,6 @@ cask "macvim-app"
 cask "menumeters"
 # Provides updates to various Microsoft products
 cask "microsoft-auto-update"
-# Meet, chat, call, and collaborate in just one place
-cask "microsoft-teams"
 # Save articles to read, highlight key content, and organise notes for review
 cask "reader"
 # Build, run, and govern agents across the software development lifecycle
