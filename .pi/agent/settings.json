@@ -1,15 +1,16 @@
 {
-  "lastChangelogVersion": "0.85.1",
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "lastChangelogVersion": "1.10.0",
   "defaultProvider": "lmstudio",
   "defaultModel": "qwen/qwen3.8-27b",
   "enableInstallTelemetry": false,
   "extensions": [
     "/usr/local/lib/node_modules/pi-ask-user/",
-    "/usr/local/lib/node_modules/pi-mcp-adapter/",
     "/usr/local/lib/node_modules/pi-subagents/",
     "/usr/local/lib/node_modules/pi-web-access/",
     "/usr/local/lib/node_modules/token-rate-pi/",
-    "/usr/local/lib/node_modules/@agnishc/edb-agent-steer/"
+    "/usr/local/lib/node_modules/@agnishc/edb-agent-steer/",
+    "builtin:mcp"
   ],
   "defaultThinkingLevel": "medium",
   "showHardwareCursor": true,
@@ -19,12 +20,11 @@
     "showTerminalProgress": true
   },
   "enabledModels": [
-    "lmstudio/qwen/qwen3.6-27b",
-    "lmstudio/qwen/qwen3.6-35b-a3b",
     "lmstudio/qwen/qwen3.8-27b",
+    "lmstudio/qwen/qwen4-35b-a3b",
     "lmstudio/google/gemma-4-31b-qat",
-    "lmstudio/google/gemma-4-26b-a4b",
-    "lmstudio/prism-ml/bonsai-27b"
+    "lmstudio/google/gemma-4-26b-a4b"
   ],
-  "theme": "dark"
+  "theme": "dark",
+  "hideThinkingBlock": true
 }

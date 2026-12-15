@@ -1,4 +1,5 @@
 {
+  "$schema": "https://pi.dev/schemas/models.schema.json",
   "providers": {
     "lmstudio": {
       "baseUrl": "http://localhost:1234/v1",
@@ -9,12 +10,6 @@
           "id": "google/gemma-4-26b-a4b"
         },
         {
-          "id": "openai/gpt-oss-20b"
-        },
-        {
-          "id": "prism-ml/bonsai-27b"
-        },
-        {
           "id": "google/gemma-4-31b",
           "contextWindow": 128000
         },
@@ -23,15 +18,12 @@
           "contextWindow": 128000
         },
         {
-          "id": "qwen/qwen3.6-27b"
-        },
-        {
           "id": "qwen/qwen3.8-27b",
-          "contextWindow": 128000
+          "contextWindow": 256000
         },
         {
-          "id": "qwen/qwen3.6-35b-a3b",
-          "contextWindow": 128000
+          "id": "qwen/qwen4-35b-a3b",
+          "contextWindow": 256000
         }
       ]
     },
